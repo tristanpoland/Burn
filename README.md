@@ -3,7 +3,7 @@
 -----
 
 <p align="center"\>
-    <img src="branding/logo.svg" alt="Burn Logo" width="400px"\>
+    <img src="./branding/logo.svg" alt="Burn Logo" width="400px"\>
 </p\>
 
 ***"Privacy is not a luxury. It is a human right."***
